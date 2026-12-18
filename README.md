@@ -63,7 +63,7 @@ The dataset contains:
 4. The dataset is loaded directly from its GitHub CSV URL.
 
 ## Project File
-`Task1_Iris_Classification.ipynb`
+`multi_class_Classification_iris.ipynb`
 
 ## Conclusion
 This project demonstrates an end-to-end machine learning classification workflow, including data exploration, model development, evaluation and comparison of two classification algorithms.
