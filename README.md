@@ -3,8 +3,9 @@
 
 
 
-TASK 1 = Multi-Class Benchmark Classification Pipeline using Logistic Regression and Decision Tree on the Iris dataset.
-# Iris Flower Classification — Machine Learning
+# TASK 1 = Multi-Class Benchmark Classification Pipeline using Logistic Regression and Decision Tree on the Iris dataset.
+
+ Iris Flower Classification — Machine Learning
 
 ## Project Overview
 This project implements a Multi-Class Classification Pipeline using the Iris flower dataset. Two machine learning algorithms are trained and evaluated to predict the species of Iris flowers based on their measurements.
