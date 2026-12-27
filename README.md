@@ -67,3 +67,49 @@ The dataset contains:
 
 ## Conclusion
 This project demonstrates an end-to-end machine learning classification workflow, including data exploration, model development, evaluation and comparison of two classification algorithms.
+
+
+# TASK 2 = Real Estate Housing Price Prediction.
+
+# Real Estate Housing Price Prediction
+
+## Project Overview
+This project predicts median house values using the California Housing dataset and compares three regression algorithms.
+
+## Dataset
+California Housing Dataset:
+
+https://raw.githubusercontent.com/ageron/handson-ml2/master/datasets/housing/housing.csv
+
+## Machine Learning Models
+1. Ordinary Least Squares (OLS) Linear Regression
+2. Ridge Regression (L2 Regularization)
+3. Lasso Regression (L1 Regularization)
+
+## Project Workflow
+1. Data loading and inspection
+2. Exploratory Data Analysis
+3. Missing value handling
+4. Feature engineering
+5. Multicollinearity analysis using VIF
+6. Categorical encoding
+7. Feature standardization
+8. Regression model training
+9. Hyperparameter tuning using GridSearchCV
+10. Model evaluation
+11. Actual vs Predicted visualization
+12. Residual error analysis
+
+## Evaluation Metrics
+- Root Mean Squared Error (RMSE)
+- Mean Absolute Error (MAE)
+- R-squared (R²)
+
+## Technologies Used
+Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Statsmodels and Google Colab.
+
+## Project Notebook
+`Task2_Housing_Price_Prediction.ipynb`
+
+## Results
+Refer to the notebook for the actual model comparison table, best hyperparameters and evaluation visualizations.
