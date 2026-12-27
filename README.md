@@ -111,8 +111,6 @@ https://raw.githubusercontent.com/ageron/handson-ml2/master/datasets/housing/hou
 ## Technologies Used
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Statsmodels and Google Colab.
 
-## Project Notebook
-`Task2_Housing_Price_Prediction.ipynb`
 
 ## Results
 Refer to the notebook for the actual model comparison table, best hyperparameters and evaluation visualizations.
