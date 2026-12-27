@@ -114,3 +114,62 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Statsmodels and Google
 
 ## Results
 Refer to the notebook for the actual model comparison table, best hyperparameters and evaluation visualizations.
+
+
+# TASK 3: Predictive Customer Churn Classification
+
+## Project Overview
+
+This project predicts customer churn using the IBM Telco Customer Churn dataset. Random Forest and XGBoost classification algorithms are implemented and compared.
+
+## Dataset
+
+**IBM Telco Customer Churn Dataset**
+
+https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv
+
+## Machine Learning Models
+
+1. Random Forest Classifier
+2. XGBoost Classifier
+
+## Project Workflow
+
+1. Data loading and inspection
+2. Exploratory Data Analysis (EDA)
+3. Data cleaning and preprocessing
+4. Missing-value handling
+5. Categorical encoding
+6. Train-test splitting
+7. Class imbalance analysis
+8. Class weighting
+9. Random Forest model training
+10. XGBoost model training
+11. Hyperparameter tuning using RandomizedSearchCV
+12. Model evaluation and comparison
+13. Confusion matrix and classification reports
+14. ROC curve and ROC-AUC analysis
+15. Precision-Recall curve analysis
+16. Feature importance visualization
+17. Final model comparison and conclusion
+
+## Evaluation Metrics
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- ROC-AUC
+- Average Precision
+
+## Technologies Used
+
+Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn and XGBoost.
+
+## Project Notebook
+
+`Customer_Churn_Classification.ipynb`
+
+## Results
+
+Refer to the notebook for the actual model performance comparison, ROC curves, classification reports and feature importance analysis.
