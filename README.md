@@ -105,6 +105,9 @@ https://raw.githubusercontent.com/ageron/handson-ml2/master/datasets/housing/hou
 - Mean Absolute Error (MAE)
 - R-squared (R²)
 
+## Project File
+`Housing_price_prediction.ipynb`
+
 ## Technologies Used
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Statsmodels and Google Colab.
 
